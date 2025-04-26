@@ -6,7 +6,7 @@ This guide describes the process of dumping your letters for viewing in Swapdood
 2. Find *Swapdoodle* and select **Browse User Save Data**:  
 ![step 2 image](https://github.com/user-attachments/assets/34b771b3-fd9f-4e0b-8926-c935272f3ca4)
 
-3. Navigate to `./user/letter`, select **<current directory>** and **Copy the entire directory** to your clipboard.
+3. Navigate to `./user/letter`, select **\<current directory\>** and **Copy the entire directory** to your clipboard.
 
 4. Paste the directory somewhere on your SD card.
 
